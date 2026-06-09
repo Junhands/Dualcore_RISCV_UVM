@@ -1,0 +1,363 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Jan 26 08:51:21 2026
+# Process ID         : 3556863
+# Current directory  : /home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/AXI_4/AXI_4.runs/synth_1
+# Command line       : vivado -log if_slave.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source if_slave.tcl
+# Log file           : /home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/AXI_4/AXI_4.runs/synth_1/if_slave.vds
+# Journal file       : /home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/AXI_4/AXI_4.runs/synth_1/vivado.jou
+# Running On         : asiclabubuntu
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.2 LTS
+# Processor Detail   : Intel(R) Xeon(R) CPU E5-2670 v2 @ 2.50GHz
+# CPU Frequency      : 2493.990 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 20
+# Host memory        : 101345 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 103493 MB
+# Available Virtual  : 90535 MB
+#-----------------------------------------------------------
+source if_slave.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental /home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/AXI_4/AXI_4.srcs/utils_1/imports/synth_1/if_master.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/AXI_4/AXI_4.srcs/utils_1/imports/synth_1/if_master.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top if_slave -part xc7vx485tffg1761-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7vx485t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7vx485t'
+INFO: [Device 21-403] Loading part xc7vx485tffg1761-2
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3557170
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2497.848 ; gain = 488.562 ; free physical = 1106 ; free virtual = 84821
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'if_slave' [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/if_slave.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'if_slave' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/if_slave.sv:1]
+WARNING: [Synth 8-7137] Register write_addr_reg in module if_slave has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/if_slave.sv:110]
+WARNING: [Synth 8-7137] Register write_len_reg in module if_slave has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/if_slave.sv:111]
+WARNING: [Synth 8-7137] Register write_size_reg in module if_slave has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/if_slave.sv:112]
+WARNING: [Synth 8-7137] Register write_burst_reg in module if_slave has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/if_slave.sv:113]
+WARNING: [Synth 8-7137] Register write_id_reg in module if_slave has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/if_slave.sv:114]
+WARNING: [Synth 8-7137] Register read_addr_reg in module if_slave has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/if_slave.sv:189]
+WARNING: [Synth 8-7137] Register read_len_reg in module if_slave has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/if_slave.sv:190]
+WARNING: [Synth 8-7137] Register read_size_reg in module if_slave has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/if_slave.sv:191]
+WARNING: [Synth 8-7137] Register read_burst_reg in module if_slave has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/if_slave.sv:192]
+WARNING: [Synth 8-7137] Register read_id_reg in module if_slave has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/if_slave.sv:193]
+WARNING: [Synth 8-3917] design if_slave has port BRESP[1] driven by constant 0
+WARNING: [Synth 8-3917] design if_slave has port BRESP[0] driven by constant 0
+WARNING: [Synth 8-3917] design if_slave has port RRESP[1] driven by constant 0
+WARNING: [Synth 8-3917] design if_slave has port RRESP[0] driven by constant 0
+WARNING: [Synth 8-7129] Port AWPROT[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWPROT[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWPROT[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWCACHE[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWCACHE[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWCACHE[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWCACHE[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWLOCK in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWQOS[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWQOS[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWQOS[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWQOS[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWREGION[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWREGION[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWREGION[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWREGION[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port WID[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port WID[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port WID[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port WID[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARPROT[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARPROT[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARPROT[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARCACHE[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARCACHE[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARCACHE[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARCACHE[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARLOCK in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARQOS[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARQOS[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARQOS[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARQOS[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARREGION[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARREGION[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARREGION[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARREGION[0] in module if_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2584.816 ; gain = 575.531 ; free physical = 1004 ; free virtual = 84719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2593.723 ; gain = 584.438 ; free physical = 1004 ; free virtual = 84719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2593.723 ; gain = 584.438 ; free physical = 1004 ; free virtual = 84719
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2593.723 ; gain = 0.000 ; free physical = 1007 ; free virtual = 84722
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/AXI_4/AXI_4.srcs/constrs_1/new/timming.xdc]
+Finished Parsing XDC File [/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/AXI_4/AXI_4.srcs/constrs_1/new/timming.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2717.465 ; gain = 0.000 ; free physical = 1013 ; free virtual = 84728
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2717.500 ; gain = 0.000 ; free physical = 1015 ; free virtual = 84730
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2717.500 ; gain = 708.215 ; free physical = 1021 ; free virtual = 84736
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7vx485tffg1761-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2725.469 ; gain = 716.184 ; free physical = 1021 ; free virtual = 84736
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2725.469 ; gain = 716.184 ; free physical = 1021 ; free virtual = 84736
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Preparing Guide Design
+---------------------------------------------------------------------------------
+CRITICAL WARNING: [Synth 8-6895] The reference checkpoint /home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/AXI_4/AXI_4.srcs/utils_1/imports/synth_1/if_master.dcp is not suitable for use with incremental synthesis for this design. Please regenerate the checkpoint for this design with -incremental_synth switch in the same Vivado session that synth_design has been run. Synthesis will continue with the default flow
+---------------------------------------------------------------------------------
+Finished Doing Graph Differ : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2725.469 ; gain = 716.184 ; free physical = 1021 ; free virtual = 84738
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Preparing Guide Design : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2725.469 ; gain = 716.184 ; free physical = 1021 ; free virtual = 84738
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2725.469 ; gain = 716.184 ; free physical = 1022 ; free virtual = 84738
+---------------------------------------------------------------------------------
+
+
+Incremental Synthesis Report Summary:
+
+1. Incremental synthesis run: no
+
+   Reason for not running incremental synthesis : 
+
+
+INFO: [Synth 8-7130] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   64 Bit       Adders := 1     
+	   3 Input   64 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 1     
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 2     
++---Registers : 
+	              256 Bit    Registers := 1     
+	               64 Bit    Registers := 1     
+	               32 Bit    Registers := 3     
+	                8 Bit    Registers := 4     
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 7     
++---Muxes : 
+	   2 Input   64 Bit        Muxes := 2     
+	   4 Input   64 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 3     
+	   4 Input   32 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 10    
+	   5 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 2800 (col length:140)
+BRAMs: 2060 (col length: RAMB18 140 RAMB36 70)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design if_slave has port BRESP[1] driven by constant 0
+WARNING: [Synth 8-3917] design if_slave has port BRESP[0] driven by constant 0
+WARNING: [Synth 8-3917] design if_slave has port RRESP[1] driven by constant 0
+WARNING: [Synth 8-3917] design if_slave has port RRESP[0] driven by constant 0
+WARNING: [Synth 8-7129] Port AWPROT[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWPROT[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWPROT[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWCACHE[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWCACHE[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWCACHE[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWCACHE[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWLOCK in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWQOS[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWQOS[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWQOS[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWQOS[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWREGION[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWREGION[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWREGION[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AWREGION[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port WID[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port WID[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port WID[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port WID[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARPROT[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARPROT[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARPROT[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARCACHE[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARCACHE[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARCACHE[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARCACHE[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARLOCK in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARQOS[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARQOS[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARQOS[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARQOS[0] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARREGION[3] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARREGION[2] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARREGION[1] in module if_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARREGION[0] in module if_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 2725.469 ; gain = 716.184 ; free physical = 973 ; free virtual = 84694
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 2777.469 ; gain = 768.184 ; free physical = 909 ; free virtual = 84630
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:42 ; elapsed = 00:00:43 . Memory (MB): peak = 2845.516 ; gain = 836.230 ; free physical = 844 ; free virtual = 84565
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 2845.516 ; gain = 836.230 ; free physical = 845 ; free virtual = 84566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 2987.328 ; gain = 978.043 ; free physical = 720 ; free virtual = 84441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 2987.328 ; gain = 978.043 ; free physical = 720 ; free virtual = 84441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 2987.328 ; gain = 978.043 ; free physical = 720 ; free virtual = 84441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 2987.328 ; gain = 978.043 ; free physical = 720 ; free virtual = 84441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 2987.328 ; gain = 978.043 ; free physical = 720 ; free virtual = 84441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 2987.328 ; gain = 978.043 ; free physical = 720 ; free virtual = 84441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    49|
+|3     |LUT1   |    67|
+|4     |LUT2   |   263|
+|5     |LUT3   |    50|
+|6     |LUT4   |    36|
+|7     |LUT5   |    16|
+|8     |LUT6   |   129|
+|9     |FDCE   |   343|
+|10    |FDRE   |   130|
+|11    |IBUF   |   938|
+|12    |OBUF   |   853|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 2987.328 ; gain = 978.043 ; free physical = 720 ; free virtual = 84441
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 1 critical warnings and 40 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 2987.328 ; gain = 854.266 ; free physical = 719 ; free virtual = 84440
+Synthesis Optimization Complete : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 2987.336 ; gain = 978.043 ; free physical = 719 ; free virtual = 84440
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2987.336 ; gain = 0.000 ; free physical = 889 ; free virtual = 84610
+INFO: [Netlist 29-17] Analyzing 49 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'if_slave' is not ideal for floorplanning, since the cellview 'if_slave' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3043.355 ; gain = 0.000 ; free physical = 892 ; free virtual = 84613
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 196d45af
+INFO: [Common 17-83] Releasing license: Synthesis
+19 Infos, 91 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:11 ; elapsed = 00:01:10 . Memory (MB): peak = 3043.391 ; gain = 1437.246 ; free physical = 892 ; free virtual = 84613
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1956.329; main = 1956.329; forked = 226.085
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3738.871; main = 3043.359; forked = 1002.398
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3067.367 ; gain = 0.000 ; free physical = 892 ; free virtual = 84613
+INFO: [Common 17-1381] The checkpoint '/home/asiclab_ubuntu/Documents/Co-FPU64/AXI_4/AXI_4/AXI_4.runs/synth_1/if_slave.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file if_slave_utilization_synth.rpt -pb if_slave_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Jan 26 08:52:41 2026...

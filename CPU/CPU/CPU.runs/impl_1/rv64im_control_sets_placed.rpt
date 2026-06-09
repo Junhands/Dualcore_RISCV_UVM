@@ -1,0 +1,212 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Fri Jan 23 13:43:55 2026
+| Host         : asiclabubuntu running 64-bit Ubuntu 22.04.2 LTS
+| Command      : report_control_sets -verbose -file rv64im_control_sets_placed.rpt
+| Design       : rv64im
+| Device       : xc7vx485t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |   134 |
+|    Minimum number of control sets                        |   134 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   403 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |   134 |
+| >= 0 to < 4        |     1 |
+| >= 4 to < 6        |    65 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    67 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               1 |            1 |
+| No           | No                    | Yes                    |            1540 |          780 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |            6224 |         4690 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++------------------+--------------------------------------------------------------------+------------------+------------------+----------------+--------------+
+|   Clock Signal   |                            Enable Signal                           | Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
++------------------+--------------------------------------------------------------------+------------------+------------------+----------------+--------------+
+| ~clk_i_IBUF_BUFG |                                                                    |                  |                1 |              1 |         1.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[3][4]_i_1__0_n_0             | rf/rst_ni        |                5 |              5 |         1.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[24][4]_i_1__0_n_0            | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[25][4]_i_1__0_n_0            | rf/rst_ni        |                5 |              5 |         1.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[26][4]_i_1__0_n_0            | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[27][4]_i_1__0_n_0            | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[28][4]_i_1__0_n_0            | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[29][4]_i_1__0_n_0            | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[2][4]_i_1__0_n_0             | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[30][4]_i_1__0_n_0            | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[23][4]_i_1__0_n_0            | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[4][4]_i_1__0_n_0             | rf/rst_ni        |                2 |              5 |         2.50 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[5][4]_i_1__0_n_0             | rf/rst_ni        |                5 |              5 |         1.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[6][4]_i_1__0_n_0             | rf/rst_ni        |                4 |              5 |         1.25 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[7][4]_i_1__0_n_0             | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[0]                           | rf/rst_ni        |                5 |              5 |         1.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[9][4]_i_1_n_0                | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[8][4]_i_1_n_0                | rf/rst_ni        |                2 |              5 |         2.50 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[6][4]_i_1_n_0                | rf/rst_ni        |                4 |              5 |         1.25 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[22][4]_i_1__0_n_0            | rf/rst_ni        |                2 |              5 |         2.50 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[21][4]_i_1__0_n_0            | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[0][4]_i_1__0_n_0             | rf/rst_ni        |                2 |              5 |         2.50 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[10][4]_i_1__0_n_0            | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[11][4]_i_1__0_n_0            | rf/rst_ni        |                4 |              5 |         1.25 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[14][4]_i_1__0_n_0            | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[12][4]_i_1__0_n_0            | rf/rst_ni        |                4 |              5 |         1.25 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[13][4]_i_1__0_n_0            | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[15][4]_i_1__0_n_0            | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[16][4]_i_1__0_n_0            | rf/rst_ni        |                4 |              5 |         1.25 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[17][4]_i_1__0_n_0            | rf/rst_ni        |                5 |              5 |         1.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[18][4]_i_1__0_n_0            | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[19][4]_i_1__0_n_0            | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[1][4]_i_1__0_n_0             | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[20][4]_i_1__0_n_0            | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[11][4]_i_1_n_0               | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[1][4]_i_1_n_0                | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[19][4]_i_1_n_0               | rf/rst_ni        |                4 |              5 |         1.25 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[18][4]_i_1_n_0               | rf/rst_ni        |                2 |              5 |         2.50 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[17][4]_i_1_n_0               | rf/rst_ni        |                4 |              5 |         1.25 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[16][4]_i_1_n_0               | rf/rst_ni        |                4 |              5 |         1.25 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[15][4]_i_1_n_0               | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[14][4]_i_1_n_0               | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[12][4]_i_1_n_0               | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[20][4]_i_1_n_0               | rf/rst_ni        |                2 |              5 |         2.50 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[13][4]_i_1_n_0               | rf/rst_ni        |                2 |              5 |         2.50 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[10][4]_i_1_n_0               | rf/rst_ni        |                2 |              5 |         2.50 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[0][4]_i_1_n_0                | rf/rst_ni        |                2 |              5 |         2.50 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[8][4]_i_1__0_n_0             | rf/rst_ni        |                3 |              5 |         1.67 |
+|  clk_i_IBUF_BUFG | decode/wb_selE_reg[0]                                              | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[9][4]_i_1__0_n_0             | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reg_manager/ROB_file_q[0]                           | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[7][4]_i_1_n_0                | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[21][4]_i_1_n_0               | rf/rst_ni        |                2 |              5 |         2.50 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[22][4]_i_1_n_0               | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[23][4]_i_1_n_0               | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[24][4]_i_1_n_0               | rf/rst_ni        |                4 |              5 |         1.25 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[25][4]_i_1_n_0               | rf/rst_ni        |                4 |              5 |         1.25 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[26][4]_i_1_n_0               | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[27][4]_i_1_n_0               | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[28][4]_i_1_n_0               | rf/rst_ni        |                4 |              5 |         1.25 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[29][4]_i_1_n_0               | rf/rst_ni        |                3 |              5 |         1.67 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[2][4]_i_1_n_0                | rf/rst_ni        |                1 |              5 |         5.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[30][4]_i_1_n_0               | rf/rst_ni        |                4 |              5 |         1.25 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[3][4]_i_1_n_0                | rf/rst_ni        |                2 |              5 |         2.50 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[4][4]_i_1_n_0                | rf/rst_ni        |                2 |              5 |         2.50 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reg_manager/ROB_file_q[5][4]_i_1_n_0                | rf/rst_ni        |                2 |              5 |         2.50 |
+|  clk_i_IBUF_BUFG | fetch_address/pc[12]_i_1_n_0                                       | rf/rst_ni        |                4 |             12 |         3.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[8][busy]_i_1_n_0     | rf/rst_ni        |               18 |             51 |         2.83 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[9][busy]_i_1_n_0     | rf/rst_ni        |               21 |             51 |         2.43 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[0][busy]_i_1__0_n_0  | rf/rst_ni        |               31 |             51 |         1.65 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[10][busy]_i_1_n_0    | rf/rst_ni        |               20 |             51 |         2.55 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[11][busy]_i_1_n_0    | rf/rst_ni        |               23 |             51 |         2.22 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[12][busy]_i_1__0_n_0 | rf/rst_ni        |               30 |             51 |         1.70 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[13][busy]_i_1__0_n_0 | rf/rst_ni        |               29 |             51 |         1.76 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[14][busy]_i_1_n_0    | rf/rst_ni        |               22 |             51 |         2.32 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[15][busy]_i_1_n_0    | rf/rst_ni        |               19 |             51 |         2.68 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[1][busy]_i_1__0_n_0  | rf/rst_ni        |               27 |             51 |         1.89 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[2][busy]_i_1__0_n_0  | rf/rst_ni        |               29 |             51 |         1.76 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[3][busy]_i_1__0_n_0  | rf/rst_ni        |               31 |             51 |         1.65 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[4][busy]_i_1__0_n_0  | rf/rst_ni        |               26 |             51 |         1.96 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[5][busy]_i_1__0_n_0  | rf/rst_ni        |               32 |             51 |         1.59 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[6][busy]_i_1_n_0     | rf/rst_ni        |               18 |             51 |         2.83 |
+| ~clk_i_IBUF_BUFG | dispatcher/CPU_reservation_station/reserv_arr[7][busy]_i_1_n_0     | rf/rst_ni        |               30 |             51 |         1.70 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[9][busy]_i_1__0_n_0  | rf/rst_ni        |               25 |             57 |         2.28 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[8][busy]_i_1__0_n_0  | rf/rst_ni        |               28 |             57 |         2.04 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[7][busy]_i_1__0_n_0  | rf/rst_ni        |               29 |             57 |         1.97 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[6][busy]_i_1__0_n_0  | rf/rst_ni        |               23 |             57 |         2.48 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[5][busy]_i_1_n_0     | rf/rst_ni        |               24 |             57 |         2.38 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[4][busy]_i_1_n_0     | rf/rst_ni        |               26 |             57 |         2.19 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[3][busy]_i_1_n_0     | rf/rst_ni        |               26 |             57 |         2.19 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[2][busy]_i_1_n_0     | rf/rst_ni        |               23 |             57 |         2.48 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[1][busy]_i_1_n_0     | rf/rst_ni        |               25 |             57 |         2.28 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[14][busy]_i_1__0_n_0 | rf/rst_ni        |               19 |             57 |         3.00 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[13][busy]_i_1_n_0    | rf/rst_ni        |               25 |             57 |         2.28 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[12][busy]_i_1_n_0    | rf/rst_ni        |               24 |             57 |         2.38 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[11][busy]_i_1__0_n_0 | rf/rst_ni        |               26 |             57 |         2.19 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[10][busy]_i_1__0_n_0 | rf/rst_ni        |               27 |             57 |         2.11 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[0][busy]_i_1_n_0     | rf/rst_ni        |               26 |             57 |         2.19 |
+| ~clk_i_IBUF_BUFG | dispatcher/FPU_reservation_station/reserv_arr[15][busy]_i_1__0_n_0 | rf/rst_ni        |               24 |             57 |         2.38 |
+|  clk_i_IBUF_BUFG | execute/E[0]                                                       | rf/rst_ni        |               15 |             63 |         4.20 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[3]_5[0]                                 | rf/rst_ni        |              126 |            128 |         1.02 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_9[0]                                 | rf/rst_ni        |              114 |            128 |         1.12 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_0[0]                                 | rf/rst_ni        |              110 |            128 |         1.16 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_1[0]                                 | rf/rst_ni        |              118 |            128 |         1.08 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_10[0]                                | rf/rst_ni        |              125 |            128 |         1.02 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_11[0]                                | rf/rst_ni        |              110 |            128 |         1.16 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_12[0]                                | rf/rst_ni        |              115 |            128 |         1.11 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_13[0]                                | rf/rst_ni        |              119 |            128 |         1.08 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_14[0]                                | rf/rst_ni        |              115 |            128 |         1.11 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_15[0]                                | rf/rst_ni        |              110 |            128 |         1.16 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_2[0]                                 | rf/rst_ni        |              120 |            128 |         1.07 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_3[0]                                 | rf/rst_ni        |              104 |            128 |         1.23 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_4[0]                                 | rf/rst_ni        |              111 |            128 |         1.15 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_5[0]                                 | rf/rst_ni        |              117 |            128 |         1.09 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_6[0]                                 | rf/rst_ni        |              110 |            128 |         1.16 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_7[0]                                 | rf/rst_ni        |              119 |            128 |         1.08 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[4]_8[0]                                 | rf/rst_ni        |              113 |            128 |         1.13 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[3]_3[0]                                 | rf/rst_ni        |              108 |            128 |         1.19 |
+| ~clk_i_IBUF_BUFG | commit/E[0]                                                        | rf/rst_ni        |              113 |            128 |         1.13 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[0]_0[0]                                 | rf/rst_ni        |              104 |            128 |         1.23 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[0]_1[0]                                 | rf/rst_ni        |              127 |            128 |         1.01 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[0]_2[0]                                 | rf/rst_ni        |              127 |            128 |         1.01 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[1]_1[0]                                 | rf/rst_ni        |              123 |            128 |         1.04 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[0]_3[0]                                 | rf/rst_ni        |              113 |            128 |         1.13 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[1]_0[0]                                 | rf/rst_ni        |              125 |            128 |         1.02 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[2]_0[0]                                 | rf/rst_ni        |              119 |            128 |         1.08 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[2]_1[0]                                 | rf/rst_ni        |              121 |            128 |         1.06 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[2]_2[0]                                 | rf/rst_ni        |              111 |            128 |         1.15 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[3]_0[0]                                 | rf/rst_ni        |              117 |            128 |         1.09 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[3]_1[0]                                 | rf/rst_ni        |              110 |            128 |         1.16 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[3]_2[0]                                 | rf/rst_ni        |              110 |            128 |         1.16 |
+| ~clk_i_IBUF_BUFG | commit/bridge_wr_addrC_reg[3]_4[0]                                 | rf/rst_ni        |              119 |            128 |         1.08 |
+| ~clk_i_IBUF_BUFG |                                                                    | rf/rst_ni        |              148 |            208 |         1.41 |
+|  clk_i_IBUF_BUFG |                                                                    | rf/rst_ni        |              632 |           1332 |         2.11 |
++------------------+--------------------------------------------------------------------+------------------+------------------+----------------+--------------+
+
+

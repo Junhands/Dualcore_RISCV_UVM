@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7vx485tffg1761-2" LaunchTime="1769143570">
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="fp_top_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="fp_top_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="RDI-RDI" Name="fp_top.vdi"/>
+  <File Type="BG-DRC" Name="fp_top.drc"/>
+  <File Type="BG-BGN" Name="fp_top.bgn"/>
+  <File Type="BITSTR-SYSDEF" Name="fp_top.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="fp_top.ltx"/>
+  <File Type="PL-LTX-FILE" Name="fp_top_pld.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="fp_top_boot.ltx"/>
+  <File Type="LTX-FILE" Name="fp_top.ltx"/>
+  <File Type="PL-BIF-FILE" Name="fp_top_pld.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="fp_top_boot.bif"/>
+  <File Type="BIF-FILE" Name="fp_top.bif"/>
+  <File Type="MMI-FILE" Name="fp_top.mmi"/>
+  <File Type="RBD_FILE" Name="fp_top.rbd"/>
+  <File Type="NPI_FILE" Name="fp_top.npi"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="fp_top_pld_unmask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="fp_top_pld_unmask_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="fp_top_pld_mask.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="fp_top_pld_markers.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="fp_top_pld_clear.rcdo"/>
+  <File Type="PL-RCDO-FILE" Name="fp_top_pld.rcdo"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="fp_top_pld_unmask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="fp_top_pld_shutdown.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="fp_top_pld_mask.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="fp_top_pld_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="fp_top_pld.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="fp_top_boot_markers.rnpi"/>
+  <File Type="BOOT_RNPI_FILE" Name="fp_top_boot.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="fp_top_markers.rcdo"/>
+  <File Type="PA-TCL" Name="fp_top.tcl"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="fp_top_bus_skew_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="fp_top_reports.tcl"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="fp_top_bus_skew_routed.rpx"/>
+  <File Type="INIT-TIMING" Name="fp_top_timing_summary_init.rpt"/>
+  <File Type="OPT-DCP" Name="fp_top_opt.dcp"/>
+  <File Type="OPT-DRC" Name="fp_top_drc_opted.rpt"/>
+  <File Type="OPT-UTIL" Name="fp_top_utilization_opted.rpt"/>
+  <File Type="PLACE-UTIL" Name="fp_top_utilization_placed.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="fp_top_utilization_opted.pb"/>
+  <File Type="PLACE-CTRL" Name="fp_top_control_sets_placed.rpt"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="fp_top_methodology_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="fp_top.hwdef"/>
+  <File Type="OPT-TIMING" Name="fp_top_timing_summary_opted.rpt"/>
+  <File Type="OPT-RQA-PB" Name="fp_top_rqa_opted.pb"/>
+  <File Type="PWROPT-DCP" Name="fp_top_pwropt.dcp"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="fp_top.nts"/>
+  <File Type="PWROPT-DRC" Name="fp_top_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="fp_top_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="fp_top_placed.dcp"/>
+  <File Type="PLACE-IO" Name="fp_top_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="fp_top_clock_utilization_placed.rpt"/>
+  <File Type="ROUTE-UTIL" Name="fp_top_utilization_routed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="fp_top_utilization_placed.pb"/>
+  <File Type="ROUTE-UTIL-PB" Name="fp_top_utilization_routed.pb"/>
+  <File Type="PLACE-SIMILARITY" Name="fp_top_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="fp_top_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-TIMING" Name="fp_top_timing_summary_placed.rpt"/>
+  <File Type="PLACE-RQA-PB" Name="fp_top_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="fp_top_postplace_pwropt.dcp"/>
+  <File Type="NOC_SOLUTION_FILE" Name="fp_top.ncr"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="fp_top_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="fp_top_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="fp_top_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="fp_top_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="fp_top_routed_error.dcp"/>
+  <File Type="MARKER-RNPI-FILE" Name="fp_top_markers.rnpi"/>
+  <File Type="ROUTE-DCP" Name="fp_top_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="fp_top_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="fp_top_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="fp_top_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="fp_top_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="fp_top_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="fp_top_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="fp_top_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="fp_top_power_routed.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="fp_top_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="fp_top_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="fp_top_route_status.rpt"/>
+  <File Type="RCDO-FILE" Name="fp_top.rcdo"/>
+  <File Type="ROUTE-STATUS-PB" Name="fp_top_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="fp_top_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="fp_top_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="fp_top_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="fp_top_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="fp_top_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="fp_top_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-RQS-PB" Name="fp_top_rqs_routed.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="fp_top_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="fp_top_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="fp_top_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="fp_top_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="fp_top_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="fp_top_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="fp_top_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="fp_top_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BG-BIT" Name="fp_top.bit"/>
+  <File Type="PDI-FILE" Name="fp_top.pdi"/>
+  <File Type="BG-BIN" Name="fp_top.bin"/>
+  <File Type="CFI_FILE" Name="fp_top.cfi"/>
+  <File Type="BITSTR-MSK" Name="fp_top.msk"/>
+  <File Type="RNPI_FILE" Name="fp_top.rnpi"/>
+  <File Type="BITSTR-RBT" Name="fp_top.rbt"/>
+  <File Type="BITSTR-NKY" Name="fp_top.nky"/>
+  <File Type="BITSTR-BMM" Name="fp_top_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="fp_top.mmi"/>
+  <File Type="BOOT-PDI-FILE" Name="fp_top_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="fp_top_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="fp_top.rcfi"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/../top_module/fp_adder.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../top_module/fp_bridge.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../float/fp_wire.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../float/fp_cmp.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../control_unit/fp_control_unit.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../lzc/lzc_wire.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../float/fp_cvt.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../float/fp_exe.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../float/fp_ext.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../float/fp_fdiv.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../float/fp_fma.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../hazard_unit/fp_hazard_unit.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../float/fp_mac.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../float/fp_max.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../registers/fp_reg_decode_execute.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../registers/fp_reg_execute_mem.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../registers/fp_reg_issue_decode.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../registers/fp_reg_mem_wb.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../registers/fp_reg_wb_commit.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../reg_file/fp_regfile.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../float/fp_rnd.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../float/fp_sgnj.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../hazard_unit/fp_shift_register.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../top_module/fp_sign_extend.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../top_module/fp_tag_comparator.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../float/fp_unit.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../lzc/lzc_128.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../lzc/lzc_16.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../lzc/lzc_256.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../lzc/lzc_32.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../lzc/lzc_4.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../lzc/lzc_64.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../lzc/lzc_8.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../top_module/mux2_1.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../top_module/mux4_1.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../top_module/mux5_1.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../top_module/fp_top.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="fp_top"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/timming.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/fp_top.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

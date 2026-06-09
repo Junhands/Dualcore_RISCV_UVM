@@ -1,0 +1,31 @@
+00000093 // addi x1, x0, 0 # CPU Base = 0x000
+20000113 // addi x2, x0, 512 # FPU Base = 0x200
+01b00193 // addi x3, x0, 27
+01200213 // addi x4, x0, 18
+fde00293 // addi x5, x0, -34
+03f00313 // addi x6, x0, 63
+d2018053 // fcvt.d.w f0, x3
+d20180d3 // fcvt.d.w f1, x3
+d2018153 // fcvt.d.w f2, x3
+d20181d3 // fcvt.d.w f3, x3
+92a76213 // ori x4, x14, -1750
+1ada0ad3 // fdiv.d f21, f20, f13
+a3ea86d3 // fle.d x13, f21, f30
+f2040f53 // fmv.d.x f30, x8
+02413027 // fsd f4, 32(x2)
+0eb0ac23 // sw x11, 248(x1)
+08013687 // fld f13, 128(x2)
+f2020b53 // fmv.d.x f22, x4
+0ea0b823 // sd x10, 240(x1)
+0cb13027 // fsd f11, 192(x2)
+0f809503 // lhu x10, 248(x1)
+022184d3 // fadd.d f9, f3, f2
+0900b403 // ld x8, 144(x1)
+c766a413 // slti x8, x13, -906
+7fb4a613 // slti x12, x9, 2043
+02c1d713 // srli x14, x3, 44
+4122d513 // srai x10, x5, 18
+b0bfe6b7 // lui x13, 0xb0bfe
+23ee8353 // fsgnj.d f6, f29, f30
+22d19253 // fsgnjn.d f4, f3, f13
+0000006f // jal x0, 0 # HALT

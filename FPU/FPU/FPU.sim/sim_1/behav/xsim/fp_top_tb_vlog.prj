@@ -1,0 +1,46 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../../../../../opt/tools/2025.2/data/rsb/busdef" \
+"../../../../../top_module/fp_adder.sv" \
+"../../../../../top_module/fp_bridge.sv" \
+"../../../../../float/fp_wire.sv" \
+"../../../../../float/fp_cmp.sv" \
+"../../../../../control_unit/fp_control_unit.sv" \
+"../../../../../lzc/lzc_wire.sv" \
+"../../../../../float/fp_cvt.sv" \
+"../../../../../float/fp_exe.sv" \
+"../../../../../float/fp_ext.sv" \
+"../../../../../float/fp_fdiv.sv" \
+"../../../../../float/fp_fma.sv" \
+"../../../../../hazard_unit/fp_hazard_unit.sv" \
+"../../../../../float/fp_mac.sv" \
+"../../../../../float/fp_max.sv" \
+"../../../../../registers/fp_reg_decode_execute.sv" \
+"../../../../../registers/fp_reg_execute_mem.sv" \
+"../../../../../registers/fp_reg_issue_decode.sv" \
+"../../../../../registers/fp_reg_mem_wb.sv" \
+"../../../../../registers/fp_reg_wb_commit.sv" \
+"../../../../../reg_file/fp_regfile.sv" \
+"../../../../../float/fp_rnd.sv" \
+"../../../../../float/fp_sgnj.sv" \
+"../../../../../hazard_unit/fp_shift_register.sv" \
+"../../../../../top_module/fp_sign_extend.sv" \
+"../../../../../top_module/fp_tag_comparator.sv" \
+"../../../../../top_module/fp_top.sv" \
+"../../../../../float/fp_unit.sv" \
+"../../../../../lzc/lzc_128.sv" \
+"../../../../../lzc/lzc_16.sv" \
+"../../../../../lzc/lzc_256.sv" \
+"../../../../../lzc/lzc_32.sv" \
+"../../../../../lzc/lzc_4.sv" \
+"../../../../../lzc/lzc_64.sv" \
+"../../../../../lzc/lzc_8.sv" \
+"../../../../../top_module/mux2_1.sv" \
+"../../../../../top_module/mux4_1.sv" \
+"../../../../../top_module/mux5_1.sv" \
+"../../../../../tb/fp_top_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

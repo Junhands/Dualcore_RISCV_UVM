@@ -1,0 +1,6 @@
+seed=50
+num=50
+hazard=False
+branch=False
+partition=independent
+concurrency=False

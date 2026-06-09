@@ -1,0 +1,6 @@
+seed=1335268157
+num=30
+hazard=False
+branch=False
+partition=independent
+concurrency=False

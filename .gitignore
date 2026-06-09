@@ -1,0 +1,40 @@
+# Vivado / Xilinx temporary files
+.Xil/
+*.jou
+*.log
+*.backup.log
+*.backup.jou
+*.str
+
+# QuestaSim / ModelSim / Xcelium temporary files
+work/
+transcript
+design.*
+xrun.*
+xcelium.d/
+*.wlf
+*.vstf
+*.db
+*.vcd
+*.fsdb
+
+# Simulation outputs & logs
+log_pipe.txt
+log_dispatch.txt
+dual_core_v2_report.txt
+regression_*.log
+bisect_*.log
+py_test_out.txt
+
+# Coverage files & reports
+*.ucdb
+coverage_html/
+coverage_report.txt
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,429 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Fri Jan 23 14:10:02 2026
+# Process ID         : 976750
+# Current directory  : /home/asiclab_ubuntu/Documents/Co-FPU64/MMU/MMU/MMU.runs/synth_1
+# Command line       : vivado -log MMU.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source MMU.tcl
+# Log file           : /home/asiclab_ubuntu/Documents/Co-FPU64/MMU/MMU/MMU.runs/synth_1/MMU.vds
+# Journal file       : /home/asiclab_ubuntu/Documents/Co-FPU64/MMU/MMU/MMU.runs/synth_1/vivado.jou
+# Running On         : asiclabubuntu
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.2 LTS
+# Processor Detail   : Intel(R) Xeon(R) CPU E5-2670 v2 @ 2.50GHz
+# CPU Frequency      : 2493.990 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 20
+# Host memory        : 101345 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 103493 MB
+# Available Virtual  : 89807 MB
+#-----------------------------------------------------------
+source MMU.tcl -notrace
+Command: synth_design -top MMU -part xc7vx485tffg1761-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7vx485t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7vx485t'
+INFO: [Device 21-403] Loading part xc7vx485tffg1761-2
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 977037
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2487.723 ; gain = 480.562 ; free physical = 544 ; free virtual = 84161
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'tag_write_enable', assumed default net type 'wire' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_Cache.sv:44]
+INFO: [Synth 8-6157] synthesizing module 'MMU' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/MMU.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'I_Cache' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_Cache.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'TagArray' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/TagArray.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'TagArray' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/TagArray.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'DataArray' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/DataArray.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'DataArray' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/DataArray.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'Comparator' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/Comparator.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'Comparator' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/Comparator.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'I_CacheController' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_CacheController.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'I_CacheController' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_CacheController.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'I_Cache' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_Cache.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'lsu_controller' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/MMU.sv:114]
+INFO: [Synth 8-6155] done synthesizing module 'lsu_controller' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/MMU.sv:114]
+INFO: [Synth 8-6157] synthesizing module 'D_Cache' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_Cache.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'D_CacheController' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_CacheController.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'D_CacheController' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_CacheController.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'D_Cache' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_Cache.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'MMU' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/MMU.sv:1]
+WARNING: [Synth 8-11357] Potential Runtime issue for 3D-RAM or RAM from Record/Structs for RAM  data_reg with 16384 registers
+WARNING: [Synth 8-6014] Unused sequential element replace_way_reg_reg was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_CacheController.sv:74]
+WARNING: [Synth 8-6014] Unused sequential element replace_way_reg_reg was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_CacheController.sv:83]
+WARNING: [Synth 8-7129] Port cpu_addr[2] in module D_CacheController is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_addr[1] in module D_CacheController is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_addr[0] in module D_CacheController is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hit_way1 in module D_CacheController is either unconnected or has no load
+WARNING: [Synth 8-7129] Port comp_miss in module D_CacheController is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_addr[1] in module I_CacheController is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cpu_addr[0] in module I_CacheController is either unconnected or has no load
+WARNING: [Synth 8-7129] Port valid_way0 in module I_CacheController is either unconnected or has no load
+WARNING: [Synth 8-7129] Port valid_way1 in module I_CacheController is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hit_way1 in module I_CacheController is either unconnected or has no load
+WARNING: [Synth 8-7129] Port comp_miss in module I_CacheController is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2619.691 ; gain = 612.531 ; free physical = 517 ; free virtual = 84135
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2634.535 ; gain = 627.375 ; free physical = 515 ; free virtual = 84133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2634.535 ; gain = 627.375 ; free physical = 515 ; free virtual = 84133
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.4 ; elapsed = 00:00:00.41 . Memory (MB): peak = 2634.535 ; gain = 0.000 ; free physical = 514 ; free virtual = 84132
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/MMU/MMU.srcs/constrs_1/new/timming.xdc]
+Finished Parsing XDC File [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/MMU/MMU.srcs/constrs_1/new/timming.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2770.246 ; gain = 0.000 ; free physical = 497 ; free virtual = 84115
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.67 ; elapsed = 00:00:00.32 . Memory (MB): peak = 2770.281 ; gain = 0.000 ; free physical = 492 ; free virtual = 84110
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:33 ; elapsed = 00:00:32 . Memory (MB): peak = 2770.281 ; gain = 763.121 ; free physical = 487 ; free virtual = 84106
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7vx485tffg1761-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:33 ; elapsed = 00:00:32 . Memory (MB): peak = 2778.250 ; gain = 771.090 ; free physical = 487 ; free virtual = 84106
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:33 ; elapsed = 00:00:32 . Memory (MB): peak = 2778.250 ; gain = 771.090 ; free physical = 487 ; free virtual = 84106
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'I_CacheController'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'D_CacheController'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+              WRITE_BACK |                              001 |                              001
+               CPU_WRITE |                              010 |                              100
+                ALLOCATE |                              011 |                              010
+                CPU_READ |                              100 |                              011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'I_CacheController'
+WARNING: [Synth 8-327] inferring latch for variable 'cpu_rdata_reg' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_CacheController.sv:104]
+WARNING: [Synth 8-327] inferring latch for variable 'data_way_select_reg' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_CacheController.sv:140]
+WARNING: [Synth 8-327] inferring latch for variable 'data_wdata_reg' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_CacheController.sv:97]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+              WRITE_BACK |                              001 |                              001
+       CPU_PREPARE_WRITE |                              010 |                              100
+               CPU_WRITE |                              011 |                              101
+                ALLOCATE |                              100 |                              010
+                CPU_READ |                              101 |                              011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'D_CacheController'
+WARNING: [Synth 8-327] inferring latch for variable 'cpu_rdata_reg' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_CacheController.sv:113]
+WARNING: [Synth 8-327] inferring latch for variable 'data_way_select_reg' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_CacheController.sv:139]
+WARNING: [Synth 8-327] inferring latch for variable 'data_wdata_reg' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_CacheController.sv:106]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:35 ; elapsed = 00:00:35 . Memory (MB): peak = 2778.250 ; gain = 771.090 ; free physical = 485 ; free virtual = 84105
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	              256 Bit    Registers := 128   
+	               22 Bit    Registers := 128   
+	                1 Bit    Registers := 320   
++---Muxes : 
+	   2 Input  256 Bit        Muxes := 4     
+	   5 Input  256 Bit        Muxes := 2     
+	   4 Input  256 Bit        Muxes := 2     
+	   6 Input  256 Bit        Muxes := 2     
+	   2 Input   64 Bit        Muxes := 7     
+	   4 Input   64 Bit        Muxes := 3     
+	   6 Input   64 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 9     
+	   5 Input   32 Bit        Muxes := 2     
+	   6 Input   32 Bit        Muxes := 1     
+	   2 Input   22 Bit        Muxes := 6     
+	   5 Input   22 Bit        Muxes := 1     
+	   6 Input   22 Bit        Muxes := 1     
+	   2 Input   12 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 14    
+	   6 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 10    
+	   5 Input    2 Bit        Muxes := 2     
+	   6 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 389   
+	   3 Input    1 Bit        Muxes := 192   
+	   5 Input    1 Bit        Muxes := 9     
+	   6 Input    1 Bit        Muxes := 9     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 2800 (col length:140)
+BRAMs: 2060 (col length: RAMB18 140 RAMB36 70)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3332] Sequential element (data_way_select_reg[1]) is unused and will be removed from module I_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_way_select_reg[0]) is unused and will be removed from module I_CacheController.
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'I_Cachei_1/i_cache_ctrl/data_way_select_reg[1]__0/Q' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_CacheController.sv:75]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_CacheController.sv:75]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_CacheController.sv:75]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'I_Cachei_1/i_cache_ctrl/data_way_select_reg[0]__0/Q' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_CacheController.sv:75]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_CacheController.sv:75]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/I_CacheController.sv:75]
+WARNING: [Synth 8-3332] Sequential element (data_way_select_reg[1]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_way_select_reg[0]) is unused and will be removed from module D_CacheController.
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'D_Cachei_2/d_cache_ctrl/data_way_select_reg[1]__0/Q' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_CacheController.sv:84]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_CacheController.sv:84]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_CacheController.sv:84]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'D_Cachei_2/d_cache_ctrl/data_way_select_reg[0]__0/Q' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_CacheController.sv:84]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_CacheController.sv:84]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/D_CacheController.sv:84]
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[255]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[254]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[253]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[252]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[251]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[250]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[249]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[248]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[247]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[246]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[245]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[244]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[243]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[242]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[241]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[240]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[239]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[238]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[237]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[236]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[235]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[234]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[233]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[232]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[231]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[230]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[229]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[228]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[227]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[226]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[225]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[224]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[223]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[222]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[221]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[220]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[219]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[218]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[217]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[216]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[215]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[214]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[213]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[212]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[211]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[210]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[209]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[208]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[207]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[206]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[205]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[204]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[203]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[202]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[201]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[200]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[199]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[198]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[197]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[196]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[195]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[194]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[193]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[192]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[191]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[190]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[189]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[188]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[187]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[186]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[185]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[184]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[183]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[182]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[181]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[180]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[179]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[178]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[177]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[176]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[175]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[174]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[173]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[172]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[171]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[170]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[169]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[168]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[167]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[166]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[165]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[164]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[163]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[162]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[161]) is unused and will be removed from module D_CacheController.
+WARNING: [Synth 8-3332] Sequential element (data_wdata_reg[160]) is unused and will be removed from module D_CacheController.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:29 ; elapsed = 00:02:32 . Memory (MB): peak = 2820.914 ; gain = 813.754 ; free physical = 577 ; free virtual = 84030
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:40 ; elapsed = 00:02:43 . Memory (MB): peak = 2826.914 ; gain = 819.754 ; free physical = 550 ; free virtual = 84003
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:44 ; elapsed = 00:02:47 . Memory (MB): peak = 2884.977 ; gain = 877.816 ; free physical = 483 ; free virtual = 83936
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:46 ; elapsed = 00:02:50 . Memory (MB): peak = 2884.977 ; gain = 877.816 ; free physical = 472 ; free virtual = 83924
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:52 ; elapsed = 00:02:56 . Memory (MB): peak = 3016.789 ; gain = 1009.629 ; free physical = 610 ; free virtual = 83604
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:52 ; elapsed = 00:02:56 . Memory (MB): peak = 3016.789 ; gain = 1009.629 ; free physical = 610 ; free virtual = 83604
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:52 ; elapsed = 00:02:56 . Memory (MB): peak = 3016.789 ; gain = 1009.629 ; free physical = 602 ; free virtual = 83596
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:52 ; elapsed = 00:02:56 . Memory (MB): peak = 3016.789 ; gain = 1009.629 ; free physical = 603 ; free virtual = 83596
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:52 ; elapsed = 00:02:57 . Memory (MB): peak = 3016.789 ; gain = 1009.629 ; free physical = 603 ; free virtual = 83597
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:52 ; elapsed = 00:02:57 . Memory (MB): peak = 3016.789 ; gain = 1009.629 ; free physical = 603 ; free virtual = 83597
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |     6|
+|3     |LUT1   |     2|
+|4     |LUT2   |     7|
+|5     |LUT3   |    14|
+|6     |LUT4   |    39|
+|7     |LUT5   |    70|
+|8     |LUT6   |   840|
+|9     |MUXF7  |   245|
+|10    |MUXF8  |     6|
+|11    |FDCE   |  2054|
+|12    |IBUF   |    55|
+|13    |OBUF   |   741|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:52 ; elapsed = 00:02:57 . Memory (MB): peak = 3016.789 ; gain = 1009.629 ; free physical = 603 ; free virtual = 83597
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 12 critical warnings and 524 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:39 ; elapsed = 00:02:45 . Memory (MB): peak = 3016.789 ; gain = 873.883 ; free physical = 603 ; free virtual = 83597
+Synthesis Optimization Complete : Time (s): cpu = 00:02:53 ; elapsed = 00:02:57 . Memory (MB): peak = 3016.797 ; gain = 1009.629 ; free physical = 603 ; free virtual = 83597
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3016.797 ; gain = 0.000 ; free physical = 777 ; free virtual = 83770
+INFO: [Netlist 29-17] Analyzing 257 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3079.754 ; gain = 0.000 ; free physical = 766 ; free virtual = 83760
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 103cd5d4
+INFO: [Common 17-83] Releasing license: Synthesis
+38 Infos, 120 Warnings, 12 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:03:16 ; elapsed = 00:03:19 . Memory (MB): peak = 3079.789 ; gain = 1476.770 ; free physical = 759 ; free virtual = 83753
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2140.325; main = 2024.176; forked = 237.229
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3910.379; main = 3079.758; forked = 1002.398
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3103.766 ; gain = 0.000 ; free physical = 757 ; free virtual = 83751
+INFO: [Common 17-1381] The checkpoint '/home/asiclab_ubuntu/Documents/Co-FPU64/MMU/MMU/MMU.runs/synth_1/MMU.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file MMU_utilization_synth.rpt -pb MMU_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Jan 23 14:13:30 2026...

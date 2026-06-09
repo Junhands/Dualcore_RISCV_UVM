@@ -1,0 +1,760 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Fri Jan 23 11:37:33 2026
+# Process ID         : 787740
+# Current directory  : /home/asiclab_ubuntu/Documents/Co-FPU64/FPU/FPU/FPU.runs/synth_1
+# Command line       : vivado -log fp_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fp_top.tcl
+# Log file           : /home/asiclab_ubuntu/Documents/Co-FPU64/FPU/FPU/FPU.runs/synth_1/fp_top.vds
+# Journal file       : /home/asiclab_ubuntu/Documents/Co-FPU64/FPU/FPU/FPU.runs/synth_1/vivado.jou
+# Running On         : asiclabubuntu
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.2 LTS
+# Processor Detail   : Intel(R) Xeon(R) CPU E5-2670 v2 @ 2.50GHz
+# CPU Frequency      : 2493.990 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 20
+# Host memory        : 101345 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 103493 MB
+# Available Virtual  : 97868 MB
+#-----------------------------------------------------------
+source fp_top.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental /home/asiclab_ubuntu/Documents/Co-FPU64/FPU/FPU/FPU.srcs/utils_1/imports/synth_1/fp_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/asiclab_ubuntu/Documents/Co-FPU64/FPU/FPU/FPU.srcs/utils_1/imports/synth_1/fp_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top fp_top -part xc7vx485tffg1761-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7vx485t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7vx485t'
+INFO: [Device 21-403] Loading part xc7vx485tffg1761-2
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 787943
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2501.066 ; gain = 489.844 ; free physical = 6258 ; free virtual = 91721
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-11067] parameter 'init_fp_operation' declared inside package 'fp_wire' shall be treated as localparam [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_wire.sv:26]
+WARNING: [Synth 8-11067] parameter 'init_fp_rnd_in' declared inside package 'fp_wire' shall be treated as localparam [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_wire.sv:132]
+WARNING: [Synth 8-11067] parameter 'init_fp_fma_reg_1' declared inside package 'fp_wire' shall be treated as localparam [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_wire.sv:188]
+WARNING: [Synth 8-11067] parameter 'init_fp_fma_reg_2' declared inside package 'fp_wire' shall be treated as localparam [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_wire.sv:259]
+WARNING: [Synth 8-11067] parameter 'init_fp_fdiv_reg_functional' declared inside package 'fp_wire' shall be treated as localparam [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_wire.sv:378]
+WARNING: [Synth 8-11067] parameter 'init_fp_fdiv_reg_fixed' declared inside package 'fp_wire' shall be treated as localparam [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_wire.sv:467]
+INFO: [Synth 8-6157] synthesizing module 'fp_top' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/fp_top.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'fp_reg_issue_decode' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/registers/fp_reg_issue_decode.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_reg_issue_decode' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/registers/fp_reg_issue_decode.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_control_unit' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/control_unit/fp_control_unit.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_control_unit' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/control_unit/fp_control_unit.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_regfile' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/reg_file/fp_regfile.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_regfile' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/reg_file/fp_regfile.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'mux2_1' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux2_1.sv:1]
+	Parameter DataWidth bound to: 12 - type: integer 
+INFO: [Synth 8-226] default block is never used [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux2_1.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'mux2_1' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux2_1.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_sign_extend' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/fp_sign_extend.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_sign_extend' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/fp_sign_extend.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_reg_decode_execute' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/registers/fp_reg_decode_execute.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_reg_decode_execute' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/registers/fp_reg_decode_execute.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_shift_register' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/hazard_unit/fp_shift_register.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_shift_register' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/hazard_unit/fp_shift_register.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'mux2_1__parameterized0' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux2_1.sv:1]
+	Parameter DataWidth bound to: 2 - type: integer 
+INFO: [Synth 8-226] default block is never used [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux2_1.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'mux2_1__parameterized0' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux2_1.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'mux2_1__parameterized1' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux2_1.sv:1]
+	Parameter DataWidth bound to: 3 - type: integer 
+INFO: [Synth 8-226] default block is never used [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux2_1.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'mux2_1__parameterized1' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux2_1.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'mux5_1' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux5_1.sv:1]
+	Parameter DataWidth bound to: 64 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mux5_1' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux5_1.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'mux4_1' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux4_1.sv:1]
+	Parameter DataWidth bound to: 64 - type: integer 
+INFO: [Synth 8-226] default block is never used [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux4_1.sv:12]
+INFO: [Synth 8-6155] done synthesizing module 'mux4_1' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux4_1.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_unit' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_unit.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'lzc_64' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_64.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'lzc_32' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_32.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'lzc_16' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_16.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'lzc_8' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_8.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'lzc_4' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_4.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'lzc_4' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_4.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'lzc_8' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_8.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'lzc_16' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_16.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'lzc_32' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_32.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'lzc_64' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_64.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'lzc_256' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_256.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'lzc_128' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_128.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'lzc_128' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_128.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'lzc_256' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/lzc/lzc_256.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_ext' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_ext.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'fp_ext' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_ext.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'fp_cmp' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_cmp.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'fp_cmp' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_cmp.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'fp_max' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_max.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'fp_max' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_max.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'fp_sgnj' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_sgnj.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'fp_sgnj' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_sgnj.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'fp_cvt' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_cvt.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'fp_cvt' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_cvt.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'fp_fma' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fma.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'fp_fma' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fma.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'fp_mac' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_mac.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'fp_mac' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_mac.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'fp_fdiv' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'fp_fdiv' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'fp_rnd' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_rnd.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'fp_rnd' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_rnd.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'fp_exe' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_exe.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'fp_exe' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_exe.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'fp_unit' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_unit.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'fp_adder' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/fp_adder.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_adder' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/fp_adder.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_reg_execute_mem' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/registers/fp_reg_execute_mem.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_reg_execute_mem' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/registers/fp_reg_execute_mem.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_reg_mem_wb' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/registers/fp_reg_mem_wb.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_reg_mem_wb' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/registers/fp_reg_mem_wb.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'mux2_1__parameterized2' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux2_1.sv:1]
+	Parameter DataWidth bound to: 64 - type: integer 
+INFO: [Synth 8-226] default block is never used [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux2_1.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'mux2_1__parameterized2' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/mux2_1.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_tag_comparator' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/fp_tag_comparator.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_tag_comparator' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/fp_tag_comparator.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_reg_wb_commit' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/registers/fp_reg_wb_commit.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_reg_wb_commit' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/registers/fp_reg_wb_commit.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_hazard_unit' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/hazard_unit/fp_hazard_unit.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_hazard_unit' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/hazard_unit/fp_hazard_unit.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fp_bridge' [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/fp_bridge.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_bridge' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/fp_bridge.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fp_top' (0#1) [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/top_module/fp_top.sv:2]
+WARNING: [Synth 8-3936] Found unconnected internal register 'v_f2i_reg[mantissa_uint]' and it is trimmed from '65' to '64' bits. [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_cvt.sv:86]
+WARNING: [Synth 8-6014] Unused sequential element r_1_reg[zero] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fma.sv:256]
+WARNING: [Synth 8-3936] Found unconnected internal register 'v_2_reg[mantissa_mac]' and it is trimmed from '164' to '163' bits. [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fma.sv:147]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[a] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[b] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[class_a] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[class_b] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[index] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[mantissa_fdiv] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[counter_fdiv] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[exponent_bias] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[counter_rnd] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[odd] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[result] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[flags] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-6014] Unused sequential element r_reg[ready] was removed.  [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_fdiv.sv:619]
+WARNING: [Synth 8-3936] Found unconnected internal register 'mant_reg' and it is trimmed from '54' to '52' bits. [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/float/fp_rnd.sv:34]
+WARNING: [Synth 8-7129] Port opcode_d[15] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_d[14] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_d[13] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_d[12] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_d[10] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_d[9] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_d[8] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_d[1] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_d[0] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_e[15] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_e[14] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_e[13] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_e[12] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_e[10] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_e[9] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_e[8] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_e[1] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_e[0] in module fp_hazard_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fmadd] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fmsub] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fnmadd] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fnmsub] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fadd] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fsub] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fmul] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fsgnj] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fcmp] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fmax] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fclass] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fmv_i2f] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fmv_f2i] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fcvt_f2f] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fcvt_i2f] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fcvt_f2i] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fcvt_op][1] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fdiv_i[op][fcvt_op][0] in module fp_fdiv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module fp_mac is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clock in module fp_mac is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[class1][6] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[class1][5] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[class1][2] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[class1][1] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fdiv] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fsqrt] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fsgnj] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fcmp] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fmax] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fclass] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fmv_i2f] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fmv_f2i] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fcvt_f2f] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fcvt_i2f] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fcvt_f2i] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fcvt_op][1] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_fma_i[op][fcvt_op][0] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port lzc_o[v] in module fp_fma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2f_i[classification][6] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2f_i[classification][5] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2f_i[classification][2] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2f_i[classification][1] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fmadd] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fmsub] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fnmadd] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fnmsub] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fadd] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fsub] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fmul] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fdiv] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fsqrt] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fsgnj] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fcmp] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fmax] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fclass] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fmv_i2f] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fmv_f2i] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fcvt_f2f] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fcvt_i2f] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[op][fcvt_f2i] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[classification][6] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[classification][5] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[classification][2] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_f2i_i[classification][1] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fmadd] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fmsub] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fnmadd] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fnmsub] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fadd] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fsub] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fmul] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fdiv] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fsqrt] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fsgnj] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fcmp] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fmax] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fclass] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fmv_i2f] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fmv_f2i] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fcvt_f2f] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fcvt_i2f] in module fp_cvt is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fp_cvt_i2f_i[op][fcvt_f2i] in module fp_cvt is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2648.035 ; gain = 636.812 ; free physical = 6129 ; free virtual = 91595
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2656.941 ; gain = 645.719 ; free physical = 6138 ; free virtual = 91603
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2656.941 ; gain = 645.719 ; free physical = 6138 ; free virtual = 91603
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.24 ; elapsed = 00:00:00.24 . Memory (MB): peak = 2656.941 ; gain = 0.000 ; free physical = 6155 ; free virtual = 91620
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/FPU/FPU.srcs/constrs_1/new/timming.xdc]
+Finished Parsing XDC File [/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/FPU/FPU.srcs/constrs_1/new/timming.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2779.684 ; gain = 0.000 ; free physical = 6189 ; free virtual = 91654
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.26 ; elapsed = 00:00:00.13 . Memory (MB): peak = 2779.719 ; gain = 0.000 ; free physical = 6189 ; free virtual = 91654
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 2779.719 ; gain = 768.496 ; free physical = 6203 ; free virtual = 91668
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7vx485tffg1761-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 2787.688 ; gain = 776.465 ; free physical = 6203 ; free virtual = 91668
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 2787.688 ; gain = 776.465 ; free physical = 6203 ; free virtual = 91668
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'r_reg[state]' in module 'fp_fdiv'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE0 |                            00001 |                              000
+                 iSTATE3 |                            00010 |                              010
+                 iSTATE2 |                            00100 |                              001
+                 iSTATE1 |                            01000 |                              011
+                  iSTATE |                            10000 |                              100
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'r_reg[state]' using encoding 'one-hot' in module 'fp_fdiv'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 2787.688 ; gain = 776.465 ; free physical = 6215 ; free virtual = 91683
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   4 Input  164 Bit       Adders := 1     
+	   2 Input  164 Bit       Adders := 1     
+	   4 Input  110 Bit       Adders := 2     
+	   3 Input  110 Bit       Adders := 2     
+	   2 Input   65 Bit       Adders := 1     
+	   2 Input   64 Bit       Adders := 3     
+	   2 Input   56 Bit       Adders := 2     
+	   2 Input   54 Bit       Adders := 1     
+	   3 Input   14 Bit       Adders := 5     
+	   4 Input   14 Bit       Adders := 4     
+	   2 Input   14 Bit       Adders := 1     
+	   2 Input   13 Bit       Adders := 3     
+	   2 Input   12 Bit       Adders := 6     
+	   2 Input   11 Bit       Adders := 6     
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 6     
++---XORs : 
+	   2 Input     32 Bit         XORs := 2     
+	   2 Input      1 Bit         XORs := 8     
++---Registers : 
+	              213 Bit    Registers := 1     
+	              164 Bit    Registers := 2     
+	              110 Bit    Registers := 4     
+	               64 Bit    Registers := 71    
+	               56 Bit    Registers := 30    
+	               54 Bit    Registers := 3     
+	               32 Bit    Registers := 1     
+	               20 Bit    Registers := 1     
+	               14 Bit    Registers := 6     
+	               13 Bit    Registers := 1     
+	                6 Bit    Registers := 2     
+	                5 Bit    Registers := 45    
+	                3 Bit    Registers := 9     
+	                2 Bit    Registers := 8     
+	                1 Bit    Registers := 174   
++---Multipliers : 
+	              53x53  Multipliers := 1     
++---Muxes : 
+	   2 Input  164 Bit        Muxes := 7     
+	   2 Input  120 Bit        Muxes := 2     
+	   2 Input  114 Bit        Muxes := 6     
+	   2 Input  110 Bit        Muxes := 2     
+	   2 Input   65 Bit        Muxes := 17    
+	   2 Input   64 Bit        Muxes := 53    
+	   4 Input   64 Bit        Muxes := 3     
+	   5 Input   64 Bit        Muxes := 1     
+	   3 Input   64 Bit        Muxes := 1     
+	   2 Input   63 Bit        Muxes := 1     
+	   2 Input   56 Bit        Muxes := 34    
+	   3 Input   56 Bit        Muxes := 2     
+	   4 Input   56 Bit        Muxes := 6     
+	   2 Input   54 Bit        Muxes := 6     
+	   5 Input   54 Bit        Muxes := 2     
+	   2 Input   53 Bit        Muxes := 4     
+	   2 Input   35 Bit        Muxes := 9     
+	   2 Input   32 Bit        Muxes := 3     
+	   2 Input   20 Bit        Muxes := 1     
+	   2 Input   14 Bit        Muxes := 15    
+	   5 Input   14 Bit        Muxes := 2     
+	   2 Input   13 Bit        Muxes := 1     
+	   2 Input   12 Bit        Muxes := 1     
+	   2 Input   11 Bit        Muxes := 2     
+	   2 Input   10 Bit        Muxes := 29    
+	   2 Input    8 Bit        Muxes := 2     
+	   2 Input    7 Bit        Muxes := 4     
+	   4 Input    7 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 12    
+	   5 Input    5 Bit        Muxes := 3     
+	   3 Input    5 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 113   
+	   6 Input    5 Bit        Muxes := 3     
+	  14 Input    5 Bit        Muxes := 1     
+	   3 Input    4 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 15    
+	   5 Input    3 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 20    
+	   3 Input    2 Bit        Muxes := 2     
+	   5 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 586   
+	   4 Input    1 Bit        Muxes := 40    
+	   5 Input    1 Bit        Muxes := 3     
+	   3 Input    1 Bit        Muxes := 8     
+	   6 Input    1 Bit        Muxes := 2     
+	  11 Input    1 Bit        Muxes := 10    
+	  14 Input    1 Bit        Muxes := 15    
+	   8 Input    1 Bit        Muxes := 4     
+	   7 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 2800 (col length:140)
+BRAMs: 2060 (col length: RAMB18 140 RAMB36 70)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP p_0_out, operation Mode is: A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP p_0_out, operation Mode is: PCIN+A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP p_0_out, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP p_0_out, operation Mode is: A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP p_0_out, operation Mode is: PCIN+A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP p_0_out, operation Mode is: PCIN+A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP p_0_out, operation Mode is: A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP p_0_out, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP p_0_out, operation Mode is: PCIN+A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP fp_sqrt_mac_comp/mul, operation Mode is: A*B.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: Generating DSP fp_sqrt_mac_comp/mul, operation Mode is: PCIN+A*B.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: Generating DSP fp_sqrt_mac_comp/mul, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: Generating DSP fp_sqrt_mac_comp/mul, operation Mode is: A*B.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: Generating DSP fp_sqrt_mac_comp/mul, operation Mode is: PCIN+A*B.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: Generating DSP fp_sqrt_mac_comp/mul, operation Mode is: PCIN+A*B.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: Generating DSP fp_sqrt_mac_comp/mul, operation Mode is: A*B.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: Generating DSP fp_sqrt_mac_comp/mul, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: Generating DSP fp_sqrt_mac_comp/mul, operation Mode is: PCIN+A*B.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: operator fp_sqrt_mac_comp/mul is absorbed into DSP fp_sqrt_mac_comp/mul.
+DSP Report: Generating DSP fp_div_mac_comp/mul, operation Mode is: A*B.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: Generating DSP fp_div_mac_comp/mul, operation Mode is: PCIN+A*B.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: Generating DSP fp_div_mac_comp/mul, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: Generating DSP fp_div_mac_comp/mul, operation Mode is: A*B.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: Generating DSP fp_div_mac_comp/mul, operation Mode is: PCIN+A*B.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: Generating DSP fp_div_mac_comp/mul, operation Mode is: PCIN+A*B.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: Generating DSP fp_div_mac_comp/mul, operation Mode is: A*B.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: Generating DSP fp_div_mac_comp/mul, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: Generating DSP fp_div_mac_comp/mul, operation Mode is: PCIN+A*B.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+DSP Report: operator fp_div_mac_comp/mul is absorbed into DSP fp_div_mac_comp/mul.
+WARNING: [Synth 8-3332] Sequential element (FSM_onehot_r_reg[state][4]) is unused and will be removed from module fp_fdiv__1.
+WARNING: [Synth 8-3332] Sequential element (FSM_onehot_r_reg[state][4]) is unused and will be removed from module fp_fdiv.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:04:18 ; elapsed = 00:04:28 . Memory (MB): peak = 3161.641 ; gain = 1150.418 ; free physical = 5821 ; free virtual = 91311
+---------------------------------------------------------------------------------
+ Sort Area is fp_unit__GB0 p_0_out_7 : 0 0 : 3236 9727 : Used 1 time 0
+ Sort Area is fp_unit__GB0 p_0_out_7 : 0 1 : 3236 9727 : Used 1 time 0
+ Sort Area is fp_unit__GB0 p_0_out_7 : 0 2 : 3255 9727 : Used 1 time 0
+ Sort Area is fp_unit__GB0 p_0_out_4 : 0 0 : 3236 9573 : Used 1 time 0
+ Sort Area is fp_unit__GB0 p_0_out_4 : 0 1 : 3101 9573 : Used 1 time 0
+ Sort Area is fp_unit__GB0 p_0_out_4 : 0 2 : 3236 9573 : Used 1 time 0
+ Sort Area is fp_unit__GB0 p_0_out_0 : 0 0 : 3101 9322 : Used 1 time 0
+ Sort Area is fp_unit__GB0 p_0_out_0 : 0 1 : 3120 9322 : Used 1 time 0
+ Sort Area is fp_unit__GB0 p_0_out_0 : 0 2 : 3101 9322 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_div_mac_comp/mul_11 : 0 0 : 3088 9285 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_div_mac_comp/mul_11 : 0 1 : 3101 9285 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_div_mac_comp/mul_11 : 0 2 : 3096 9285 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_sqrt_mac_comp/mul_b : 0 0 : 3088 9285 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_sqrt_mac_comp/mul_b : 0 1 : 3101 9285 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_sqrt_mac_comp/mul_b : 0 2 : 3096 9285 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_div_mac_comp/mul_12 : 0 0 : 3088 9266 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_div_mac_comp/mul_12 : 0 1 : 3096 9266 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_div_mac_comp/mul_12 : 0 2 : 3082 9266 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_sqrt_mac_comp/mul_e : 0 0 : 3088 9266 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_sqrt_mac_comp/mul_e : 0 1 : 3096 9266 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_sqrt_mac_comp/mul_e : 0 2 : 3082 9266 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_div_mac_comp/mul_10 : 0 0 : 3101 8912 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_div_mac_comp/mul_10 : 0 1 : 2710 8912 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_div_mac_comp/mul_10 : 0 2 : 3101 8912 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_sqrt_mac_comp/mul_9 : 0 0 : 3101 8912 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_sqrt_mac_comp/mul_9 : 0 1 : 2710 8912 : Used 1 time 0
+ Sort Area is fp_unit__GB1 fp_sqrt_mac_comp/mul_9 : 0 2 : 3101 8912 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+---------------------+---------------+----------------+
+|Module Name | RTL Object          | Depth x Width | Implemented As | 
++------------+---------------------+---------------+----------------+
+|fp_fdiv     | reciprocal_lut      | 128x8         | LUT            | 
+|fp_fdiv     | reciprocal_root_lut | 128x8         | LUT            | 
+|fp_fdiv     | reciprocal_lut      | 128x8         | LUT            | 
+|fp_fdiv     | reciprocal_root_lut | 128x8         | LUT            | 
+|fp_fdiv     | reciprocal_lut      | 128x8         | LUT            | 
+|fp_fdiv     | reciprocal_root_lut | 128x8         | LUT            | 
++------------+---------------------+---------------+----------------+
+
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|fp_fma      | A*B            | 20     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | PCIN+A*B       | 20     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | (PCIN>>17)+A*B | 20     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | A*B            | 20     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | PCIN+A*B       | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | PCIN+A*B       | 20     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | (PCIN>>17)+A*B | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | PCIN+A*B       | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | A*B            | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B       | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | (PCIN>>17)+A*B | 22     | 18     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | A*B            | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B       | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B       | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | (PCIN>>17)+A*B | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B       | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | A*B            | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B       | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | (PCIN>>17)+A*B | 22     | 18     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | A*B            | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B       | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B       | 22     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | (PCIN>>17)+A*B | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B       | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:04:32 ; elapsed = 00:04:42 . Memory (MB): peak = 3161.641 ; gain = 1150.418 ; free physical = 5813 ; free virtual = 91304
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:06:39 ; elapsed = 00:06:52 . Memory (MB): peak = 3443.688 ; gain = 1432.465 ; free physical = 5516 ; free virtual = 91010
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:07:04 ; elapsed = 00:07:18 . Memory (MB): peak = 3467.711 ; gain = 1456.488 ; free physical = 5486 ; free virtual = 90977
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:07:12 ; elapsed = 00:07:26 . Memory (MB): peak = 3467.711 ; gain = 1456.488 ; free physical = 5489 ; free virtual = 90980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:07:12 ; elapsed = 00:07:26 . Memory (MB): peak = 3467.711 ; gain = 1456.488 ; free physical = 5489 ; free virtual = 90980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:07:17 ; elapsed = 00:07:31 . Memory (MB): peak = 3467.711 ; gain = 1456.488 ; free physical = 5491 ; free virtual = 90982
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:07:17 ; elapsed = 00:07:32 . Memory (MB): peak = 3467.711 ; gain = 1456.488 ; free physical = 5490 ; free virtual = 90981
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:07:19 ; elapsed = 00:07:34 . Memory (MB): peak = 3467.711 ; gain = 1456.488 ; free physical = 5490 ; free virtual = 90981
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:07:19 ; elapsed = 00:07:34 . Memory (MB): peak = 3467.711 ; gain = 1456.488 ; free physical = 5490 ; free virtual = 90981
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------+-----------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name | RTL Name                                      | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------+-----------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|fp_top      | fp_shift_register/reg_array_reg[8][reg_write] | 6      | 9     | YES          | NO                 | YES               | 9      | 0       | 
+|fp_top      | fp_shift_register/reg_array_reg[3][reg_write] | 5      | 9     | YES          | NO                 | YES               | 9      | 0       | 
++------------+-----------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping  | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|fp_mac      | A*B          | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B     | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN>>17+A*B | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | A*B          | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B     | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B     | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | A*B          | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN>>17+A*B | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B     | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | A*B          | 19     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | PCIN+A*B     | 19     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | PCIN>>17+A*B | 19     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | A*B          | 19     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | PCIN+A*B     | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | PCIN+A*B     | 19     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | A*B          | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | PCIN>>17+A*B | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_fma      | PCIN+A*B     | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | A*B          | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B     | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN>>17+A*B | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | A*B          | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B     | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B     | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | A*B          | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN>>17+A*B | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp_mac      | PCIN+A*B     | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |BUFG    |     1|
+|2     |CARRY4  |   507|
+|3     |DSP48E1 |    27|
+|4     |LUT1    |   250|
+|5     |LUT2    |  1634|
+|6     |LUT3    |  1508|
+|7     |LUT4    |  1533|
+|8     |LUT5    |  3595|
+|9     |LUT6    | 10584|
+|10    |MUXF7   |  2119|
+|11    |MUXF8   |  1035|
+|12    |SRL16E  |    18|
+|13    |FDCE    |  4893|
+|14    |FDPE    |     1|
+|15    |FDRE    |  2620|
+|16    |FDSE    |     2|
+|17    |IBUF    |   177|
+|18    |OBUF    |   109|
+|19    |OBUFT   |    64|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:07:19 ; elapsed = 00:07:34 . Memory (MB): peak = 3467.711 ; gain = 1456.488 ; free physical = 5498 ; free virtual = 90989
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 2 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:07:09 ; elapsed = 00:07:24 . Memory (MB): peak = 3467.711 ; gain = 1333.711 ; free physical = 5498 ; free virtual = 90989
+Synthesis Optimization Complete : Time (s): cpu = 00:07:19 ; elapsed = 00:07:34 . Memory (MB): peak = 3467.719 ; gain = 1456.488 ; free physical = 5498 ; free virtual = 90989
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.27 ; elapsed = 00:00:00.27 . Memory (MB): peak = 3467.719 ; gain = 0.000 ; free physical = 5670 ; free virtual = 91161
+INFO: [Netlist 29-17] Analyzing 3688 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3523.738 ; gain = 0.000 ; free physical = 5666 ; free virtual = 91157
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 9055d50a
+INFO: [Common 17-83] Releasing license: Synthesis
+104 Infos, 125 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:07:51 ; elapsed = 00:08:02 . Memory (MB): peak = 3523.773 ; gain = 1921.629 ; free physical = 5665 ; free virtual = 91157
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2852.157; main = 2626.846; forked = 283.062
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4470.113; main = 3523.742; forked = 1002.398
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.15 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3547.750 ; gain = 0.000 ; free physical = 5663 ; free virtual = 91156
+INFO: [Common 17-1381] The checkpoint '/home/asiclab_ubuntu/Documents/Co-FPU64/FPU/FPU/FPU.runs/synth_1/fp_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file fp_top_utilization_synth.rpt -pb fp_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Jan 23 11:45:47 2026...

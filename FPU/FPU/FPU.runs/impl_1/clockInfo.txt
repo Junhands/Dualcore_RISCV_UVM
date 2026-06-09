@@ -1,0 +1,10 @@
+-------------------------------------
+| Tool Version : Vivado v.2025.2
+| Date         : Fri Jan 23 11:47:29 2026
+| Host         : asiclabubuntu
+| Design       : design_1
+| Device       : xc7vx485t-ffg1761-2--
+-------------------------------------
+
+For more information on clockInfo.txt clock routing debug file see https://support.xilinx.com/s/article/000035660?language=en_US
+
